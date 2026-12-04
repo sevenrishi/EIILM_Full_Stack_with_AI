@@ -58,9 +58,9 @@ It is also a practical project for understanding Python programming concepts suc
 ## 📂 Project Structure
 
 ```text
-Smart-Calculator-Pro/
+Smart-Calculator/
 │
-├── smart_calculator.py
+├── main.py
 └── README.md
 ```
 
@@ -74,19 +74,19 @@ Smart-Calculator-Pro/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Smart-Calculator-Pro.git
+git clone https://github.com/sevenrishi/EIILM_Full_Stack_with_AI/projects/Smart%20Calculator.git
 ```
 
 ### Step 2: Navigate to the Project Directory
 
 ```bash
-cd Smart-Calculator-Pro
+cd Smart_Calculator
 ```
 
 ### Step 3: Run the Application
 
 ```bash
-python smart_calculator.py
+python main.py
 ```
 
 No external Python packages are required.
